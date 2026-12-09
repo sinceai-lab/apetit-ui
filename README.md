@@ -1,6 +1,6 @@
 # Apetit Farm insights (apetit-ui)
 
-One Apetit-themed UI over every service in the sinceai stack: the Coraine broker, live yield inference (through the backend), weather, provenance, a native chat over the FIWARE chat-bot, and C3 and Streamlit embeds.
+One Apetit-themed UI over every service in the sinceai stack: the Coraine broker, live yield inference (through the backend), weather, provenance, a native chat over the FIWARE chat-bot, and C3 and Streamlit embeds. 
 
 Stack: Bun + React 19 + TypeScript + Tailwind v4, served by `Bun.serve` with an HTML import. The browser only talks to this server (`/api/*`). The server reads the upstreams and is **read-only** against them. The only POST is the chat pass-through.
 
